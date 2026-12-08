@@ -1,0 +1,6 @@
+{
+  "name": "PulseEQ",
+  "description": "Universal Android equalizer, bass booster, 3D surround, and per-device sound controller with foreground audio engine and built-in real-time bass synthesizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
